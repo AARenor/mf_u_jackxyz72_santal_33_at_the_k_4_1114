@@ -6,7 +6,7 @@ TEXT = 'Sandalwood 20g, cardamom 2g, iris 8g, violet 1g, ambrox 4g, leather 6g, 
 
 
 def output_dir() -> str:
-    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output"
 
 
 def main() -> None:
